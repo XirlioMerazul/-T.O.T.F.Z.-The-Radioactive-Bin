@@ -1,0 +1,188 @@
+/* T.O.T.F.Z. — Complete S.T.A.L.K.E.R. 2 Emission & Autumn Zone Theme for MO2 */
+
+QWidget {
+    background-color: #141213;
+    color: #ede6df;
+    selection-background-color: #8f1d24;
+    selection-color: #ffffff;
+}
+
+QMainWindow::separator {
+    background-color: #2b2324;
+    width: 4px;
+    height: 4px;
+}
+
+/* Toolbars & Menus */
+QMenuBar, QToolBar {
+    background-color: #1b1718;
+    color: #ede6df;
+    border-bottom: 1px solid #3a2326;
+    spacing: 4px;
+}
+
+QMenuBar::item:selected, QToolButton:hover {
+    background-color: #3d181c;
+    border: 1px solid #a8242c;
+    border-radius: 3px;
+}
+
+QMenu {
+    background-color: #1a1617;
+    color: #ede6df;
+    border: 1px solid #592025;
+}
+
+QMenu::item:selected {
+    background-color: #8f1d24;
+    color: #ffffff;
+}
+
+/* Mod List (Left Pane) with Stalker & Tornado Watermark */
+QTreeView#modList {
+    background-color: #100e0f;
+    background-image: url("./totfz_assets/stalker_bg.png");
+    background-position: bottom right;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    alternate-background-color: rgba(23, 20, 21, 150);
+    color: #ede6df;
+    border: 1px solid #2e2425;
+    gridline-color: #241c1d;
+}
+
+/* Right-Hand Tabs (Data, Downloads, Saves, Plugins) with Ferris Wheel Watermark */
+QTabWidget::pane QTreeView, QTabWidget::pane QListView, QTabWidget::pane QTableView {
+    background-color: #100e0f;
+    background-image: url("./totfz_assets/ferris_bg.png");
+    background-position: bottom right;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    alternate-background-color: rgba(23, 20, 21, 150);
+    color: #ede6df;
+    border: 1px solid #2e2425;
+    gridline-color: #241c1d;
+}
+
+/* Log Panel & Text Boxes */
+QTextEdit, QPlainTextEdit {
+    background-color: #100e0f;
+    color: #dcd4cc;
+    border: 1px solid #2e2425;
+}
+
+QTreeView::item, QListView::item, QTableView::item {
+    background-color: transparent;
+    color: #ede6df;
+}
+
+QTreeView::item:hover, QListView::item:hover {
+    background-color: rgba(41, 24, 26, 200);
+    color: #ffffff;
+}
+
+QTreeView::item:selected, QListView::item:selected {
+    background-color: rgba(125, 25, 32, 225);
+    color: #ffffff;
+}
+
+/* Column Headers */
+QHeaderView::section {
+    background-color: #1f191a;
+    color: #d99b52;
+    padding: 4px 6px;
+    border: 1px solid #332628;
+    font-weight: bold;
+}
+
+QHeaderView::section:hover {
+    background-color: #331b1e;
+    color: #ffcf87;
+}
+
+/* Tabs (Data, Saves, Downloads, Plugins) */
+QTabWidget::pane {
+    border: 1px solid #332628;
+    background-color: #141213;
+}
+
+QTabBar::tab {
+    background-color: #1c1718;
+    color: #b5a8a1;
+    padding: 6px 14px;
+    border: 1px solid #2e2425;
+    border-bottom: none;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #2b1619;
+    color: #ffcf87;
+    border-top: 2px solid #c92a34;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #241b1c;
+    color: #ede6df;
+}
+
+/* Buttons & Run Button Accent */
+QPushButton {
+    background-color: #241c1d;
+    color: #ede6df;
+    border: 1px solid #4a2c30;
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+QPushButton:hover {
+    background-color: #3b191d;
+    border-color: #c92a34;
+}
+
+QPushButton:pressed {
+    background-color: #6e151b;
+}
+
+QPushButton#startButton {
+    background-color: #7a181f;
+    border: 1px solid #d93843;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+QPushButton#startButton:hover {
+    background-color: #9e1f28;
+    border-color: #ff5964;
+}
+
+/* Inputs & Dropdowns */
+QLineEdit, QComboBox, QSpinBox {
+    background-color: #1a1516;
+    border: 1px solid #3d2b2d;
+    padding: 3px 6px;
+    border-radius: 3px;
+    color: #f0e8e1;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 1px solid #c92a34;
+}
+
+/* Scrollbars */
+QScrollBar:vertical, QScrollBar:horizontal {
+    background: #121011;
+    width: 10px;
+    height: 10px;
+}
+
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal {
+    background: #3d292b;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover, QScrollBar::handle:horizontal:hover {
+    background: #8f1d24;
+}
