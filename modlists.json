@@ -1,0 +1,35 @@
+[
+  {
+    "title": "[T.O.T.F.Z.] - The Radioactive Bin",
+    "description": "The Tales of The Forgotten Zone Mod Collection for S.T.A.L.K.E.R. 2.",
+    "author": "XirlioMerazul",
+    "maintainers": [
+      "XirlioMerazul"
+    ],
+    "namespacedName": "totfz-radioactive-bin/TOTFZTheRadioactiveBin",
+    "repositoryName": "totfz-radioactive-bin",
+    "machineURL": "TOTFZTheRadioactiveBin",
+    "game": "stalker2heartofchornobyl",
+    "official": false,
+    "nsfw": false,
+    "utility_list": false,
+    "force_down": false,
+    "image_contains_title": true,
+    "version": "0.0.1",
+    "links": {
+      "image": "",
+      "readme": "",
+      "download": "",
+      "machineURL": "TOTFZTheRadioactiveBin"
+    },
+    "download_metadata": {
+      "Hash": "hrYKov2OL9o=",
+      "Size": 132272851,
+      "NumberOfArchives": 167,
+      "SizeOfArchives": 12577949150,
+      "NumberOfInstalledFiles": 4102,
+      "SizeOfInstalledFiles": 15142853021,
+      "TotalSize": 27720802171
+    }
+  }
+]
