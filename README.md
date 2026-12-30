@@ -140,7 +140,12 @@ When you start the game, you will most likely notice that:
 Reshade:
 
 [XRF Visual Manager](https://www.nexusmods.com/site/mods/2550) for the custom ReShade shader the collection is built in mind with. This should normally be provided directly through the wabbajack modlist compile, but here it is, in case it's somehow not.
-Keybindings:
+The preset is set for vibrant colors, if you dislike that and would like your saturation toned down, feel free to tweak it to your liking.
+
+<img width="2553" height="1437" alt="Screenshot 2026-12-30 162927" src="https://github.com/user-attachments/assets/80293649-cd0b-4690-b0f4-731416e62cc8" />
+
+
+Reshade Keybindings:
 
 `Insert` - Reshade Overlay 
 `Page Up` - Effect Toggle
