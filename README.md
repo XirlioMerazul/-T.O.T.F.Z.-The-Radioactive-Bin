@@ -134,7 +134,12 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 9. Environment Audio Controls settings can be found in Main Menu -> Options -> Sound ; this is related to [Environment Audio Controls](https://www.nexusmods.com/stalker2heartofchornobyl/mods/3018) and [Environment Birds (new Night Birds)](https://www.nexusmods.com/stalker2heartofchornobyl/mods/2975)
 
-<img width="1455" height="1300" alt="Screenshot 2026-12-30 174524" src="https://github.com/user-attachments/assets/9bc5c06d-4b51-4a4d-a56f-68bbb68d1d8c" />
+  <img width="1455" height="1300" alt="Screenshot 2026-12-30 174524" src="https://github.com/user-attachments/assets/9bc5c06d-4b51-4a4d-a56f-68bbb68d1d8c" />
+
+10. `K` brings over the Skill Tree menu, this is where you'll do the build customization.
+
+  <img width="2554" height="1439" alt="Screenshot 2026-12-30 180923" src="https://github.com/user-attachments/assets/ae3555ab-71c0-4df2-90e0-a372c82263c3" />
+
 
 10. It's imperative that you understand Lootable Zone and Craftable Zone ; or Lootable Zone at the bare minimum. I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and Lootable Zone related information.
     
