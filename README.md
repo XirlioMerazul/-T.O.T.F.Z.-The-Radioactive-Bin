@@ -14,7 +14,7 @@ Welcome to the **[T.O.T.F.Z.] — Tales of The Forgotten Zone (The Radioactive B
 **[T.O.T.F.Z.]** is a custom **Wabbajack Mod List** powered by **Mod Organizer 2 (MO2)** and custom MO2 plugins made by XirlioMerazul, which provide not only an easier installation of certain problematic mods and mod compatibility management, but also proper load order assigning (not just the left panel, but the actual pak mod files themselves). 
 It expands survival mechanics, A-Life encounters, anomalies, gear, and atmosphere across the Zone while keeping everything neatly organized inside a self-contained MO2 portable instance.
 
-> ⚠️ **Current Status:** `v0.0.1 -WIP-` (Early Work-in-Progress build — testing & feedback welcome and required).
+> ⚠️ **Current Status:** `v0.0.2 -WIP-` (Early Work-in-Progress build — testing & feedback welcome and required).
 
 ---
 
