@@ -1,3 +1,7 @@
+<img width="1344" height="756" alt="TOTFZ NEW5 LogoRemoved" src="https://github.com/user-attachments/assets/d5580865-c112-436f-bb28-90fa86eb2513" />
+
+
+
 # [T.O.T.F.Z.] — Tales of The Forgotten Zone (The Radioactive Bin)
 ### Official WORK IN PROGRESS Wabbajack Installation Guide -- This guide is subject to changes as progress is made on the collection.
 
