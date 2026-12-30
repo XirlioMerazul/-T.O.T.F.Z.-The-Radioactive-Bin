@@ -154,7 +154,12 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
     <img width="2555" height="1437" alt="Screenshot 2026-12-30 182326" src="https://github.com/user-attachments/assets/87e4c477-4786-4f9c-b020-7aec8bff4eb7" />
 
-    
+14. `Z` and `C` are keybinds used for leaning and [Unarmed Lean](https://www.nexusmods.com/stalker2heartofchornobyl/mods/2923) is a thing; `RightALT` is used for Free Look.
+15. `RightALT` + `T` enters Ammo Check animation; you can use this to check your ammo in Immersive Mode or if you turn off the HUD.
+
+    <img width="1591" height="808" alt="Screenshot 2026-12-30 183420" src="https://github.com/user-attachments/assets/e2e3ce5d-ec66-4030-ab2d-588569399bad" />
+
+
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
 ##  Step 5 — Troubleshooting in-game issues
