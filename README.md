@@ -124,6 +124,8 @@ Keybindings:
 `Page Down` - Effect Reload
 Keybinds subject to changes.
 
+If Reshade doesn't want to load the shader and/or preset, make sure Start-up preset, Effect search paths and Texture search paths are correctly set up. If you don't know how to set them yourself, feel free to ask for help on discord.
+
 ---
 
 Troubleshooting Launch/Shader Compilation issue:
