@@ -99,9 +99,9 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 2. Ensure **`[T.O.T.F.Z.] - The Radioactive Bin v0.0.1-WIP-`** is selected in the top-left **Profile** dropdown.
 3. Ensure **S.T.A.L.K.E.R. 2: Heart of Chornobyl** is selected in the top-right executable dropdown, then click **Run**.
 4. **Always launch the game through Mod Organizer 2** (launching from Steam directly will load vanilla S.T.A.L.K.E.R. 2).
-5. **Always ensure the game's executable is correctly set up, or your game won't launch, here is mine as an example.
+5. **Always ensure the game's executable is correctly set up**, or your game won't launch, here is mine as an example.
 <img width="946" height="458" alt="image" src="https://github.com/user-attachments/assets/8bc34d43-b431-48ef-aaa0-651155b3fef1" />
-
+6.  **NEVER SKIP TO DLC**, always start your game from the beginning on a new save, do not skip to DLC, issues will be plenty.
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
 ##  Step 5 — Troubleshooting in-game issues
