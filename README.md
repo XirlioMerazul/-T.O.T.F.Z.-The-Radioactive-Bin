@@ -133,7 +133,8 @@ When you start the game, you will most likely notice that:
 
 
 4. Your knife and lantern/flashlight are not usable, this is due to Lootable Zone, I highly recommend you read the [Lootable Zone Systems Guide](https://app.notion.com/p/5-Gameplay-Systems-3cd9b3bade3c81e5bd44e4957a8b46ed) ; I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and other information as well.
-5. Your saving doesn't work as normal; as far as I recall [Better Ballistics Redux](https://www.nexusmods.com/stalker2heartofchornobyl/mods/129) is the reason and it also states: Ironman difficulty save has to be manually created in the pause menu, as auto-saving is disabled in this mode.
+5. Your shooting doesn't work, it's probably due to Lootable Zone's bolt system being unchecked, I get that it's not something everyone likes, but it's part of the collection and the mod, check it if you can't shoot.
+6. Your saving doesn't work as normal; as far as I recall [Better Ballistics Redux](https://www.nexusmods.com/stalker2heartofchornobyl/mods/129) is the reason and it also states: Ironman difficulty save has to be manually created in the pause menu, as auto-saving is disabled in this mode.
    
 ---
 
