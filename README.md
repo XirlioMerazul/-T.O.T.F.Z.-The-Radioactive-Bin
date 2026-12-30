@@ -147,6 +147,9 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
     <img width="807" height="733" alt="Screenshot 2026-12-30 182024" src="https://github.com/user-attachments/assets/ee1e5e5e-4b11-44c0-a2b1-6190a54e7521" />
 
+<img width="2524" height="404" alt="Screenshot 2026-12-30 182211" src="https://github.com/user-attachments/assets/9564285c-1b00-45b4-93e7-2e7a7c363192" />
+
+
     
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
