@@ -104,6 +104,12 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
+
+
+Reshade:
+
+[XRF Visual Manager](https://www.nexusmods.com/site/mods/2550) for the custom ReShade shader the collection is built in mind with. This should normally be provided directly through the wabbajack modlist compile, but here it is, in case it's somehow not.
+
 ---
 
 Troubleshooting Launch/Shader Compilation issue:
