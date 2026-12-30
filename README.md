@@ -25,7 +25,7 @@ It expands survival mechanics, A-Life encounters, anomalies, gear, and atmospher
 * **Total Disk Space Required:** **~30 GB free space** on an SSD (ideally SSD NVMe M.2 , but a SATA 3 SSD should work as well, though it's noticeably slower)
   * **Download Archives (`downloads`):** ~13 GB 
   * **Installed Modlist (`mods` + MO2):** ~15 GB 
-  * *(Tip: Once installation finishes, you can keep the `downloads` folder to make future list updates faster, or delete it to free up ~12.6 GB).*
+  * *(Tip: Once installation finishes, you can keep the `downloads` folder to make future list updates faster, or delete it to free up ~12.6 GB). Note that storage requirements may change in the future as the collection is receiving updates.*
 
 **TARGET DESKTOP HARDWARE**:
 - GPU RTX4070 12GB
