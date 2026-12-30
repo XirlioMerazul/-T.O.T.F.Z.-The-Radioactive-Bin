@@ -118,7 +118,7 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 
 
-8. **NEVER USE CUSTOM RULES**, Veteran and IRONMAN are the recommended difficulties, never choose CUSTOM RULES, there will be issues. NOTE: Ironman currently has some "injuries" related issues at the start of a save, so play on Veteran until it's addressed.
+8. **NEVER USE CUSTOM RULES**, Veteran and IRONMAN are the recommended difficulties, never choose CUSTOM RULES, there will be issues. NOTE: Ironman currently has some random "injuries" related issues at the start of a save, so play on Veteran until it's addressed, or try your luck.
 
 
 <img width="2497" height="1418" alt="Screenshot 2026-12-30 162130" src="https://github.com/user-attachments/assets/4efe36e6-3b12-4706-bcaf-7a04acb68099" />
