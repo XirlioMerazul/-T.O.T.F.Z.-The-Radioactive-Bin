@@ -109,7 +109,9 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 Troubleshooting Launch/Shader Compilation issue:
 
  If your game refuses to launch or doesn't go past shader compilation, clear your %localappdata%\stalker2\Saved\SaveGames ; for whatever reason, corrupt save files can prevent shader compilation.
+ 
  If that fails, your best bet is to clear the %localappdata%\stalker2\Saved  folder entirely. NOTE: This will delete your save files and your settings, so make a backup just in case.
+ 
  If your game still refuses to launch, ask on discord directly.
 
 
