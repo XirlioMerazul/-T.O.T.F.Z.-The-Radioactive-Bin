@@ -141,7 +141,12 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
   <img width="2554" height="1439" alt="Screenshot 2026-12-30 180923" src="https://github.com/user-attachments/assets/ae3555ab-71c0-4df2-90e0-a372c82263c3" />
 
 
-10. It's imperative that you understand Lootable Zone and Craftable Zone ; or Lootable Zone at the bare minimum. I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and Lootable Zone related information.
+11. It's imperative that you understand Lootable Zone and Craftable Zone ; or Lootable Zone at the bare minimum. I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and Lootable Zone related information.
+
+12. Sitting by a campfire will slowly regenerate your HP, keep that in mind, while you're looking at the image bellow, take a minute to familiarize yourself with the new HUD.
+
+    <img width="807" height="733" alt="Screenshot 2026-12-30 182024" src="https://github.com/user-attachments/assets/ee1e5e5e-4b11-44c0-a2b1-6190a54e7521" />
+
     
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
