@@ -135,7 +135,7 @@ Troubleshooting Launch/Shader Compilation issue:
 **[T.O.T.F.Z.]** ships with custom MO2 tools and plugins, to make managing S.T.A.L.K.E.R. 2 mods easier:
 
 * **Duplicate Your Profile Before Editing:** In MO2, click **Profiles -> Manage**, copy the official `[T.O.T.F.Z.]` profile, and name it `Personal [NoDelete]` before adding or disabling mods.
-* **Automatic `.pak` Load Order Sync (`Stalker 2 — Sync Pak Load Order`):** Unreal Engine 5 loads `.pak` files alphabetically rather than by MO2 priority. This list includes a built-in plugin under **Tools (puzzle piece) -> Stalker 2 — Sync Pak Load Order** (which also runs automatically on launch) to prefix `.pak`/`.utoc`/`.ucas` archives with their exact MO2 priority numbers.
+* **Automatic `.pak` Load Order Sync (`Stalker 2 — Sync Pak Load Order`):** Unreal Engine 5 loads `.pak` files alphabetically rather than by MO2 priority. This list includes a built-in plugin under **Tools (puzzle piece) -> Stalker 2 — Sync Pak Load Order** (which should also run automatically on launch) to prefix `.pak`/`.utoc`/`.ucas` archives with their exact MO2 priority numbers.
 
 <img width="549" height="226" alt="Load Order Sync Pak" src="https://github.com/user-attachments/assets/9afc8ab0-cab6-46a0-8ef9-5588e68b1edb" />
 
