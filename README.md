@@ -175,6 +175,7 @@ When you start the game, you will most likely notice that:
    
 6. Your shooting doesn't work, it's probably due to Lootable Zone's bolt system being unchecked, I get that it's not something everyone likes, but it's part of the collection and the mod, check it if you can't shoot.
 7. Your saving doesn't work as normal; as far as I recall [Better Ballistics Redux](https://www.nexusmods.com/stalker2heartofchornobyl/mods/129) is the reason and it also states: Ironman difficulty save has to be manually created in the pause menu, as auto-saving is disabled in this mode.
+8.  You can't bring the [HARDENED - Skill Tree](https://www.nexusmods.com/stalker2heartofchornobyl/mods/3533) menu up because of the PDA; known issue. Open the PDA, close the PDA and hit `K` as it closes, it's a little finicky and requires some timing, but you'll get there after a couple of tries. I'll fix it eventually.
    
 ---
 
