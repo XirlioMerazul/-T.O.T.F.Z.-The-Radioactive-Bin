@@ -1,0 +1,139 @@
+# [T.O.T.F.Z.] — Tales of The Forgotten Zone (The Radioactive Bin)
+### Official WORK IN PROGRESS Wabbajack Installation Guide -- This guide is subject to changes as progress is made on the collection.
+
+---
+
+## 📌 Overview
+
+Welcome to the **[T.O.T.F.Z.] — Tales of The Forgotten Zone (The Radioactive Bin)** installation guide for **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
+
+**[T.O.T.F.Z.]** is a custom **Wabbajack Mod List** powered by **Mod Organizer 2 (MO2)** and custom MO2 plugins made by XirlioMerazul. 
+It expands survival mechanics, A-Life encounters, anomalies, gear, and atmosphere across the Zone while keeping everything neatly organized inside a self-contained MO2 portable instance.
+
+> ⚠️ **Current Status:** `v0.0.1 -WIP-` (Early Work-in-Progress build — testing & feedback welcome and required).
+
+---
+
+## ⚙️ System Requirements & Storage
+
+* **Operating System:** Windows 10 / 11 (64-bit)
+* **Base Game & DLC Required:** Official **Steam** installation of **S.T.A.L.K.E.R. 2: Heart of Chornobyl (v2.1.5)** + the **Cost of Hope** expansion DLC
+* **Total Disk Space Required:** **~30 GB free space** on an SSD (ideally SSD NVMe M.2 , but a SATA 3 SSD should work as well, though it's noticeably slower)
+  * **Download Archives (`downloads`):** ~13 GB 
+  * **Installed Modlist (`mods` + MO2):** ~15 GB 
+  * *(Tip: Once installation finishes, you can keep the `downloads` folder to make future list updates faster, or delete it to free up ~12.6 GB).*
+
+---
+
+## 🛠️ Required Software & Game Ownership
+
+Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites installed:
+
+### 1. Microsoft Visual C++ & .NET Runtimes
+* [Microsoft Visual C++ Redistributable (x64)](https://aka.ms)
+* [Latest .NET Desktop Runtime](https://microsoft.com)
+
+### 2. Clean Steam Copy of S.T.A.L.K.E.R. 2 (v2.1.5) + Cost of Hope DLC
+* Must be a legitimate **Steam** copy of **S.T.A.L.K.E.R. 2: Heart of Chornobyl** updated to **v2.1.5** with the **Cost of Hope** expansion owned and installed (verify under **Steam -> Properties -> DLC** that **Cost of Hope** is checked and downloaded).
+* **Disable Automatic Steam Updates** so future patches don't break your modded playthrough:
+  1. Open **Steam** -> right-click **S.T.A.L.K.E.R. 2: Heart of Chornobyl** -> **Properties**.
+  2. Go to **Updates** -> set **Automatic Updates** to **"Wait until I launch the game"**.
+
+---
+
+## 🧹 Step 1 — Clean Your Vanilla Game Directory (Mandatory)
+
+**[T.O.T.F.Z.]** requires a completely clean, unmodded vanilla game directory. Leftover files from Steam Workshop, Vortex, or manual installs will load outside MO2 and cause crashes.
+
+1. **Remove Steam Workshop Mods:**
+   * Open Steam -> **S.T.A.L.K.E.R. 2 -> Workshop -> Your Files -> Subscribed Items** -> unsubscribe from everything.
+   * Confirm `<SteamLibrary>\steamapps\workshop\content\1643320\` is empty.
+2. **Purge Vortex Mods (if ever used):**
+   * Open Vortex -> select S.T.A.L.K.E.R. 2 -> click **Purge Mods**, then close Vortex.
+3. **Clear Manual Mods in Vanilla Folders:**
+   * Open `...\SteamLibrary\steamapps\common\S.T.A.L.K.E.R. 2 Heart of Chornobyl\Stalker2\Content\Paks\~mods\` and delete any `.pak`, `.utoc`, `.ucas`, or subfolders inside it.
+   * Open `...\Stalker2\Binaries\Win64\` and remove any old manually added `.asi`, `UE4SS`, or proxy `.dll` files (`winmm.dll`, `dsound.dll`, `dwmapi.dll`).
+4. **Clear Old AppData Configs & Shader Cache:**
+   * Press **`Win + R`**, type `%localappdata%\Stalker2\Saved\`, and press **Enter**.
+   * Delete any leftover `Engine.ini` inside `Config\Windows\` and delete `Stalker2_PCD3D_SM6.upipelinecache` so shaders compile fresh.
+5. **Verify Game Files & Run Vanilla Once:**
+   * In Steam: **Properties -> Installed Files -> Verify integrity of game files** (confirming both the base game and **Cost of Hope** DLC verify cleanly).
+   * Launch S.T.A.L.K.E.R. 2 once from Steam until the main menu loads, then exit.
+
+---
+
+## 📦 Step 2 — Set Up Wabbajack & Download `[T.O.T.F.Z.]`
+
+1. **Nexus Mods Account:** Log into your [Nexus Mods](https://nexusmods.com) account (a **Nexus Premium** account automates all 167 downloads; a Free account works too, but requires clicking through each download manually).
+2. **Download Wabbajack (`v4.3.2.0` or newer):**
+   * Grab the latest release from [wabbajack.org](https://wabbajack.org).
+   * Place `Wabbajack.exe` in a clean root folder like **`C:\Wabbajack\`** or **`D:\Wabbajack\`** (do **not** run it from `Desktop`, `Downloads`, `OneDrive`, your game folder, or other system protected locations.).
+   * Open Wabbajack, go to **Settings** (gear icon), and log into **Nexus Mods**. **Nexus premium is highly recommended for a smooth and automated process.**
+3. **Download the `[T.O.T.F.Z.]` Wabbajack File:**
+   * Go to the [T.O.T.F.Z. GitHub Releases Page](https://github.com) and download the latest **`.wabbajack`** file (`T.O.T.F.Z..-The.Radioactive.Bin.v0.0.1.-WIP-.wabbajack`).
+
+---
+
+## ⬇️ Step 3 — Install `[T.O.T.F.Z.]` via Wabbajack
+
+1. Create a clean installation folder near the root of an SSD (for example: **`E:\TOTFZ\`** or **`D:\Modlists\TOTFZ\`**).
+   * ⚠️ **Never** install into your S.T.A.L.K.E.R. 2 Steam folder or `Program Files` or other system protected locations.
+2. Open **Wabbajack** -> click **Browse lists** (or **Install From Disk**).
+3. Click the **`...` / Install From Disk** button and select the `.wabbajack` file you downloaded.
+4. Set your paths:
+   * **Modlist Installation Location:** `E:\TOTFZ` 
+   * **Resource Download Location:** `E:\TOTFZ\downloads`
+5. Click **Install** and wait for Wabbajack to finish downloading and extracting all archives.
+6. Once Wabbajack shows **Installation Complete**, close Wabbajack.
+
+---
+
+## ▶️ Step 4 — Launching & Playing `[T.O.T.F.Z.]`
+
+1. Open your installation folder (`E:\TOTFZ\`) and run **`ModOrganizer.exe`**.
+   * *(Accept the NXM link (Nexusmods) association if prompted).*
+2. Ensure **`[T.O.T.F.Z.] - The Radioactive Bin v0.0.1-WIP-`** is selected in the top-left **Profile** dropdown.
+3. Ensure **S.T.A.L.K.E.R. 2: Heart of Chornobyl** is selected in the top-right executable dropdown, then click **Run**.
+4. **Always launch the game through Mod Organizer 2** (launching from Steam directly will load vanilla S.T.A.L.K.E.R. 2).
+5. **Always ensure the game's executable is correctly set up, or your game won't launch, here is mine as an example.
+<img width="946" height="458" alt="image" src="https://github.com/user-attachments/assets/8bc34d43-b431-48ef-aaa0-651155b3fef1" />
+
+> ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
+
+---
+
+Troubleshooting Launch/Shader Compilation issue:
+
+ If your game refuses to launch or doesn't go past shader compilation, clear your %localappdata%\stalker2\Saved\SaveGames ; for whatever reason, corrupt save files can prevent shader compilation.
+ If that fails, your best bet is to clear the %localappdata%\stalker2\Saved  folder entirely. NOTE: This will delete your save files and your settings, so make a backup just in case.
+ If your game still refuses to launch, ask on discord directly.
+
+
+
+## 🔧 Built-In MO2 Tools & Customizing the List
+
+**[T.O.T.F.Z.]** ships with custom MO2 tools and plugins, to make managing S.T.A.L.K.E.R. 2 mods easier:
+
+* **Duplicate Your Profile Before Editing:** In MO2, click **Profiles -> Manage**, copy the official `[T.O.T.F.Z.]` profile, and name it `Personal [NoDelete]` before adding or disabling mods.
+* **Automatic `.pak` Load Order Sync (`Stalker 2 — Sync Pak Load Order`):** Unreal Engine 5 loads `.pak` files alphabetically rather than by MO2 priority. This list includes a built-in plugin under **Tools (puzzle piece) -> Stalker 2 — Sync Pak Load Order** (which also runs automatically on launch) to prefix `.pak`/`.utoc`/`.ucas` archives with their exact MO2 priority numbers.
+* **Compatibility Checker (`Collection — Compatibility Report`):** Check **Tools -> Collection — Compatibility Report** if you add extra mods to scan for duplicate proxy DLL hooks or broken IoStore `.utoc`/`.ucas` pairs.
+* **In-Game Mod Menus:**
+  * **`F10` or `~` (Tilde):** UE4SS Developer Console
+  * **`F4` or `Insert`:** Zonesmith Menu
+  * **`B`  :** Mod Configuration Menu
+  * **Pause Menu -> MCM:** Mod Configuration Menu (for Emission Tornado, AR Goggles, etc.)
+
+---
+
+## 🗑️ Uninstalling `[T.O.T.F.Z.]`
+
+Because **[T.O.T.F.Z.]** runs inside a self-contained MO2 portable instance:
+1. Close S.T.A.L.K.E.R. 2 and Mod Organizer 2.
+2. Delete your installation folder (`E:\TOTFZ\`).
+3. Your vanilla S.T.A.L.K.E.R. 2 installation remains completely untouched (unless you've somehow messed with it that is).
+
+---
+
+*Welcome to [T.O.T.F.Z.] Stalker, welcome to [The Radioactive Bin](https://discord.gg/r7p2Kz6trJ).*
+
+
