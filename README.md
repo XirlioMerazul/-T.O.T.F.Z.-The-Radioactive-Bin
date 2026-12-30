@@ -28,9 +28,10 @@ It expands survival mechanics, A-Life encounters, anomalies, gear, and atmospher
   * *(Tip: Once installation finishes, you can keep the `downloads` folder to make future list updates faster, or delete it to free up ~12.6 GB).*
 
 **TARGET DESKTOP HARDWARE:
-GPU RTX4070 12GB
-CPU Intel i7-13700F
-RAM 32GB DDR5 4400Mhz**
+- GPU RTX4070 12GB
+- CPU Intel i7-13700F
+- RAM 32GB DDR5 4400Mhz**
+  
 This is what the collection is built and optimized for, that doesn't mean you can't try, let me know how it goes and what hardware you have.
 ---
 
