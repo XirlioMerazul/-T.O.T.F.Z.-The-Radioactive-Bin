@@ -207,7 +207,9 @@ If Reshade doesn't want to load the shader and/or preset, make sure Start-up pre
 Troubleshooting Launch/Shader Compilation issue:
 
  If your game refuses to launch or doesn't go past shader compilation, clear your `%localappdata%\stalker2\Saved\SaveGames` ; for whatever reason, corrupt save files can prevent shader compilation on boot.
+ 
  If that fails try deleting `%localappdata%\Stalker2\Saved\Config` some config files can also prevent asset load and shader compilation on boot.
+ 
  If that fails, your best bet is to clear the entire `%localappdata%\stalker2\Saved`  folder entirely. NOTE: This will delete your save files and your settings, so make a backup just in case.
 
  You can also try clearing the MO2 `Overwrites` folder.
