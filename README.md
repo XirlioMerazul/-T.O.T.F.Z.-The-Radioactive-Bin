@@ -100,12 +100,23 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 3. Ensure **S.T.A.L.K.E.R. 2: Heart of Chornobyl** is selected in the top-right executable dropdown, then click **Run**.
 4. **Always launch the game through Mod Organizer 2** (launching from Steam directly will load vanilla S.T.A.L.K.E.R. 2).
 5. **Always ensure the game's executable is correctly set up**, or your game won't launch, here is mine as an example.
+
    
 <img width="946" height="458" alt="image" src="https://github.com/user-attachments/assets/8bc34d43-b431-48ef-aaa0-651155b3fef1" />
 
+
 7.  **NEVER SKIP TO DLC**, always start your game from the beginning on a new save, do not skip to DLC, issues will be plenty.
 
+
 <img width="2450" height="1357" alt="Screenshot 2026-12-30 162023" src="https://github.com/user-attachments/assets/3c281b4d-8cb4-4b4a-842b-01d2ae02d193" />
+
+
+
+8. **NEVER USE CUSTOM RULES**, Veteran and IRONMAN are the recommended difficulties, never choose CUSTOM RULES, there will be issues.
+
+
+<img width="2497" height="1418" alt="Screenshot 2026-12-30 162130" src="https://github.com/user-attachments/assets/4efe36e6-3b12-4706-bcaf-7a04acb68099" />
+
 
    
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
