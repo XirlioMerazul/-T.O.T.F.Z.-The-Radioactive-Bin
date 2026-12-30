@@ -131,7 +131,12 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 
 8. [Zone Essentials](https://www.nexusmods.com/stalker2heartofchornobyl/mods/3010) - it's highly recommended that you read up on the controls and features of this mod.
-   
+
+9. Environment Audio Controls settings can be found in Main Menu -> Options -> Sound ; this is related to [Environment Audio Controls](https://www.nexusmods.com/stalker2heartofchornobyl/mods/3018) and [Environment Birds (new Night Birds)](https://www.nexusmods.com/stalker2heartofchornobyl/mods/2975)
+
+<img width="1455" height="1300" alt="Screenshot 2026-12-30 174524" src="https://github.com/user-attachments/assets/9bc5c06d-4b51-4a4d-a56f-68bbb68d1d8c" />
+
+    
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
 ##  Step 5 — Troubleshooting in-game issues
