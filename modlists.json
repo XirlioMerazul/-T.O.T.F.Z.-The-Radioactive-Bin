@@ -1,0 +1,42 @@
+[
+  {
+    "title": "[T.O.T.F.Z.] - The Radioactive Bin",
+    "description": "The Tales of The Forgotten Zone Mod Collection for S.T.A.L.K.E.R. 2: Heart of Chornobyl.",
+    "author": "XirlioMerazul",
+    "maintainers": [
+      "github/XirlioMerazul"
+    ],
+    "game": "stalker2",
+    "official": false,
+    "tags": [
+      "Overhaul",
+      "A-Life",
+      "Atmosphere"
+    ],
+    "nsfw": false,
+    "utility_list": false,
+    "image_contains_title": true,
+    "DisplayVersionOnlyInInstallerView": false,
+    "force_down": false,
+    "links": {
+      "image": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/blob/9c2a99862f98ea91d0130b8b33f737dcd6d34689/ToTFZ%20Image%20assets/TOTFZ_Splash1.jpg?raw=true",
+      "readme": "hhttps://raw.githubusercontent.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/9c2a99862f98ea91d0130b8b33f737dcd6d34689/README.md",
+      "download": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/releases/download/v0.0.1/T.O.T.F.Z.-.The.Radioactive.Bin.v0.0.1.-WIP-.wabbajack",
+      "machineURL": "TOTFZTheRadioactiveBin",
+      "websiteURL": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin"
+    },
+    "download_metadata": {
+      "Hash": "hrYKov2OL9o=",
+      "Size": 132272851,
+      "NumberOfArchives": 167,
+      "SizeOfArchives": 12577949150,
+      "NumberOfInstalledFiles": 4102,
+      "SizeOfInstalledFiles": 15142853021,
+      "TotalSize": 27720802171
+    },
+    "version": "0.0.1",
+    "dateCreated": "2026-12-30T11:55:00Z",
+    "dateUpdated": "2026-12-30T11:55:00Z",
+    "repositoryName": ""
+  }
+]
