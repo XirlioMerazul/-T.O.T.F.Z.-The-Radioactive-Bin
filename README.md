@@ -150,6 +150,10 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 <img width="2524" height="404" alt="Screenshot 2026-12-30 182211" src="https://github.com/user-attachments/assets/9564285c-1b00-45b4-93e7-2e7a7c363192" />
 
 
+13. 3D PDA is a thing, but keep in mind that you still need a battery to use the PDA, see Lootable Zone Wiki.
+
+    <img width="2555" height="1437" alt="Screenshot 2026-12-30 182326" src="https://github.com/user-attachments/assets/87e4c477-4786-4f9c-b020-7aec8bff4eb7" />
+
     
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
