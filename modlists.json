@@ -17,8 +17,8 @@
     "image_contains_title": true,
     "version": "0.0.1",
     "links": {
-      "image": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/blob/main/ToTFZ%20Image%20assets/TOTFZ_WIP.png?raw=true",
-      "readme": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/blob/main/README.md",
+      "image": "https://raw.githubusercontent.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/main/ToTFZ%20Image%20assets/TOTFZ_WIP.png",
+      "readme": "https://raw.githubusercontent.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/main/README.md",
       "download": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/releases/download/v0.0.1/T.O.T.F.Z.-.The.Radioactive.Bin.v0.0.1.-WIP-.wabbajack",
       "machineURL": "TOTFZTheRadioactiveBin"
     },
