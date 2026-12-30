@@ -136,6 +136,7 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 <img width="1455" height="1300" alt="Screenshot 2026-12-30 174524" src="https://github.com/user-attachments/assets/9bc5c06d-4b51-4a4d-a56f-68bbb68d1d8c" />
 
+10. It's imperative that you understand Lootable Zone and Craftable Zone ; or Lootable Zone at the bare minimum. I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and Lootable Zone related information.
     
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
@@ -149,10 +150,14 @@ When you start the game, you will most likely notice that:
 
 <img width="2204" height="1348" alt="Screenshot 2026-12-30 162450" src="https://github.com/user-attachments/assets/a01522cd-4b50-45d2-9491-f6f9efa81bbf" />
 
+3. Your knife and lantern/flashlight are not usable, this is due to Lootable Zone, I highly recommend you read the [Lootable Zone Systems Guide](https://app.notion.com/p/5-Gameplay-Systems-3cd9b3bade3c81e5bd44e4957a8b46ed) ; I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and other information as well.
+4. You have issues with your backpacks, this is because you didn't read the Lootable Zone wiki and didn't pre-load backpacks in MCM.
 
-4. Your knife and lantern/flashlight are not usable, this is due to Lootable Zone, I highly recommend you read the [Lootable Zone Systems Guide](https://app.notion.com/p/5-Gameplay-Systems-3cd9b3bade3c81e5bd44e4957a8b46ed) ; I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and other information as well.
-5. Your shooting doesn't work, it's probably due to Lootable Zone's bolt system being unchecked, I get that it's not something everyone likes, but it's part of the collection and the mod, check it if you can't shoot.
-6. Your saving doesn't work as normal; as far as I recall [Better Ballistics Redux](https://www.nexusmods.com/stalker2heartofchornobyl/mods/129) is the reason and it also states: Ironman difficulty save has to be manually created in the pause menu, as auto-saving is disabled in this mode.
+<img width="1112" height="994" alt="Screenshot 2026-12-30 174845" src="https://github.com/user-attachments/assets/9be2347b-941f-4920-bc78-89eed05affd6" />
+
+   
+6. Your shooting doesn't work, it's probably due to Lootable Zone's bolt system being unchecked, I get that it's not something everyone likes, but it's part of the collection and the mod, check it if you can't shoot.
+7. Your saving doesn't work as normal; as far as I recall [Better Ballistics Redux](https://www.nexusmods.com/stalker2heartofchornobyl/mods/129) is the reason and it also states: Ironman difficulty save has to be manually created in the pause menu, as auto-saving is disabled in this mode.
    
 ---
 
