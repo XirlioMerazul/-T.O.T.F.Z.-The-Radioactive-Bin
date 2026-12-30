@@ -110,6 +110,7 @@ When you start the game, you will most likely notice that:
 1. You have no sound once you get into a save, to fix this press `ESC` to go into the menu and go exit the menu after, sound should now return.
 2. You have no bolts to throw, to fix this, press `B` or `ESC` and enter `MCM` -> Lootable Zone -> toggle off Bolt System; toggle it on again if you want to play with the Bolt System, but toggling it off once is necessary to be able to start playing and bypass the initial anomaly.
 3. Your knife and lantern/flashlight are not usable, this is due to Lootable Zone, I highly recommend you read the [Lootable Zone Systems Guide](https://app.notion.com/p/5-Gameplay-Systems-3cd9b3bade3c81e5bd44e4957a8b46ed) ; I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and other information as well.
+4. Your saving doesn't work as normal; as far as I recall [Better Ballistics Redux](https://www.nexusmods.com/stalker2heartofchornobyl/mods/129) is the reason and it also states: Ironman difficulty save has to be manually created in the pause menu, as auto-saving is disabled in this mode.
 
 Reshade:
 
