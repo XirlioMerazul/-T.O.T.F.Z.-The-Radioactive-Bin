@@ -111,11 +111,11 @@ Recommended for 32 GB RAM:
 
 Min: 20000 MB - 40000 MB  -- Bare minimum 20GB needs to be set.
 
-Press Windows + R → type sysdm.cpl,3 → Enter
+Press `Windows + R` → type `sysdm.cpl` → `Enter`
 
-Performance → Settings → Advanced → Virtual memory → Change…
+`Performance` → `Settings` → `Advanced` → `Virtual memory` → `Change…`
 
-Disable Automatically manage... → Custom size: Initial 20480 / Maximum 40960
+Disable `Automatically manage...` → Custom size: Initial 20480 / Maximum 40960
 
 Set → Apply → OK → Restart
 
