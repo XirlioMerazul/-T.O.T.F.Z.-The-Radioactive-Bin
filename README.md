@@ -101,7 +101,17 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 ---
 
-## ▶️ Step 4 — Launching & Playing `[T.O.T.F.Z.]`
+## 🔧 Step 4 — Pagefile Size
+
+<img width="746" height="1102" alt="Screenshot 2026-12-31 163012" src="https://github.com/user-attachments/assets/82b0559d-6636-4c04-a2b5-9d535b827c31" />
+
+Stability recommendations, set virtual memory (pagefile size):
+Recommended for 32 GB RAM:
+Min: 20000 MB - 40000 MB  -- Bare minimum 20GB needs to be set.
+
+---
+
+## ▶️ Step 5 — Launching & Playing `[T.O.T.F.Z.]`
 
 1. Open your installation folder (`E:\TOTFZ\`) and run **`ModOrganizer.exe`**.
    * *(Accept the NXM link (Nexusmods) association if prompted).*
@@ -168,7 +178,7 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
-##  Step 5 — Troubleshooting in-game issues
+##  Step 6 — Troubleshooting in-game issues
 
 When you start the game, you will most likely notice that:
 1. You have no sound once you get into a save, to fix this press `ESC` to go into the menu and go exit the menu after, sound should now return.
@@ -191,15 +201,16 @@ When you start the game, you will most likely notice that:
    
 ---
 
-Reshade:
+## Reshade:
 
 [XRF Visual Manager](https://www.nexusmods.com/site/mods/2550) for the custom ReShade shader the collection is built in mind with. This should normally be provided directly through the wabbajack modlist compile, but here it is, in case it's somehow not.
 The preset is set for vibrant colors, if you dislike that and would like your saturation toned down, feel free to tweak it to your liking.
 
 <img width="2553" height="1437" alt="Screenshot 2026-12-30 162927" src="https://github.com/user-attachments/assets/80293649-cd0b-4690-b0f4-731416e62cc8" />
 
+---
 
-Reshade Keybindings:
+## ⚙️Reshade Keybindings:
 
 `Insert` - Reshade Overlay 
 `Page Up` - Effect Toggle
@@ -210,7 +221,7 @@ If Reshade doesn't want to load the shader and/or preset, make sure Start-up pre
 
 ---
 
-Troubleshooting Launch/Shader Compilation issue:
+## 🚨Troubleshooting Launch/Shader Compilation issue:
 
 
  If you can enter the game but can't get back in, remove the `%localappdata%\stalker2\Saved\STEAM` folder, I believe this is the folder with the actual save data, which can interfere with asset load and shader compilation, if they get corrupted for whatever reason.
@@ -226,7 +237,8 @@ Troubleshooting Launch/Shader Compilation issue:
  <img width="2557" height="1389" alt="Screenshot 2026-12-30 175633" src="https://github.com/user-attachments/assets/1aa81213-412b-4181-b486-1238c93ac256" />
 
  
- If your game still refuses to launch, ask on discord directly.
+If your game still refuses to launch, ask on discord directly.
+
 ---
 
 ## 🔧 Built-In MO2 Tools & Customizing the List
@@ -246,7 +258,7 @@ Troubleshooting Launch/Shader Compilation issue:
 
 ---
 
-* **In-Game Mod Menus:**
+## ⚙️In-Game Mod Menus:
   * **`F10` or `~` (Tilde):** UE4SS Developer Console
   * **`F4` or `Insert`:** Zonesmith Menu
   * **`B`  :** Mod Configuration Menu
