@@ -109,6 +109,8 @@ Stability recommendations, set virtual memory (pagefile size):
 Recommended for 32 GB RAM:
 Min: 20000 MB - 40000 MB  -- Bare minimum 20GB needs to be set.
 
+[Follow instructions here if you don't know how to set it up yourself.](https://www.tomshardware.com/news/how-to-manage-virtual-memory-pagefile-windows-10,36929.html)
+
 ---
 
 ## ▶️ Step 5 — Launching & Playing `[T.O.T.F.Z.]`
