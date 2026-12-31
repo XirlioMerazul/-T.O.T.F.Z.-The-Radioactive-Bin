@@ -160,6 +160,11 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
     <img width="1591" height="808" alt="Screenshot 2026-12-30 183420" src="https://github.com/user-attachments/assets/e2e3ce5d-ec66-4030-ab2d-588569399bad" />
 
 
+16. `,` is for the ZST Watch
+
+    <img width="1507" height="1018" alt="Screenshot 2026-12-31 112105" src="https://github.com/user-attachments/assets/520d2662-1e81-4f4f-86ca-360b3924050d" />
+
+
 > ⏳ **Important:** When closing S.T.A.L.K.E.R. 2, wait for MO2 to unlock on its own — do **not** force-close MO2 or click "Unlock" while the game is shutting down.
 
 ##  Step 5 — Troubleshooting in-game issues
