@@ -12,6 +12,20 @@ from PyQt6.QtWidgets import QMessageBox
 
 _PAK_EXTS = (".pak", ".utoc", ".ucas", ".sig")
 _PREFIX_RE = re.compile(r"^\d{4}_")
+_Z_SPAM_RE = re.compile(r"^z+_+", re.IGNORECASE)
+_Z_SINGLE_RE = re.compile(r"^z(?=[A-Z0-9])")
+
+
+def _normalize_stem(raw_stem: str) -> str:
+    """Strip old 4-digit prefixes and author z-spam, and normalize _P suffix."""
+    stem = _PREFIX_RE.sub("", raw_stem)
+    stem = _Z_SPAM_RE.sub("", stem)
+    stem = _Z_SINGLE_RE.sub("", stem)
+    if stem.lower().endswith("_p"):
+        stem = stem[:-2] + "_P"
+    else:
+        stem = f"{stem}_P"
+    return stem
 
 
 def _sync_pak_load_order(organizer: mobase.IOrganizer, silent: bool = True) -> tuple[int, int]:
@@ -40,8 +54,6 @@ def _sync_pak_load_order(organizer: mobase.IOrganizer, silent: bool = True) -> t
         if not mods_dir.is_dir():
             continue
 
-        # Group companion files (.pak, .utoc, .ucas, .sig) by (parent_dir, clean_stem)
-        # across ~mods and any nested subfolders inside ~mods.
         stems: dict[tuple[Path, str], list[Path]] = {}
         try:
             entries = list(mods_dir.rglob("*"))
@@ -53,7 +65,7 @@ def _sync_pak_load_order(organizer: mobase.IOrganizer, silent: bool = True) -> t
                 continue
             if entry.suffix.lower() not in _PAK_EXTS:
                 continue
-            clean_stem = _PREFIX_RE.sub("", entry.stem)
+            clean_stem = _normalize_stem(entry.stem)
             stems.setdefault((entry.parent, clean_stem), []).append(entry)
 
         if not stems:
@@ -61,9 +73,6 @@ def _sync_pak_load_order(organizer: mobase.IOrganizer, silent: bool = True) -> t
 
         prefix = f"{prio:04d}_"
         mod_changed = False
-
-        # Track stems placed at root ~mods so two subfolders inside the same mod
-        # with identical pak names never overwrite each other when flattened.
         used_root_stems: set[str] = set()
 
         for (parent_dir, clean_stem), files in sorted(stems.items(), key=lambda x: str(x[0])):
@@ -89,7 +98,6 @@ def _sync_pak_load_order(organizer: mobase.IOrganizer, silent: bool = True) -> t
             if group_changed:
                 renamed_groups += 1
 
-        # Remove now-empty subfolders left inside ~mods
         if mod_changed:
             for sub in sorted((p for p in mods_dir.rglob("*") if p.is_dir()), reverse=True):
                 try:
@@ -102,7 +110,7 @@ def _sync_pak_load_order(organizer: mobase.IOrganizer, silent: bool = True) -> t
         organizer.refresh()
 
     if not silent:
-        qInfo(f"[S2PakOrder] Synced {renamed_groups} pak package(s) across {touched_mods} mod(s).")
+        qInfo(f"[S2PakOrder] Synced {renamed_groups} package(s) across {touched_mods} mod(s).")
 
     return renamed_groups, touched_mods
 
@@ -125,12 +133,12 @@ class Stalker2PakOrderSync(mobase.IPluginTool):
 
     def description(self) -> str:
         return (
-            "Flattens subfolders in ~mods and prefixes .pak/.utoc/.ucas/.sig files with their "
-            "4-digit MO2 left-pane priority so Unreal Engine 5 loads them in exact MO2 order."
+            "Flattens subfolders in ~mods, normalizes z-prefixes and _P suffixes, and prefixes "
+            ".pak/.utoc/.ucas/.sig files with their 4-digit MO2 left-pane priority."
         )
 
     def version(self) -> mobase.VersionInfo:
-        return mobase.VersionInfo(1, 0, 4, 0)
+        return mobase.VersionInfo(1, 3, 0, 0)
 
     def settings(self) -> list[mobase.PluginSetting]:
         return [
