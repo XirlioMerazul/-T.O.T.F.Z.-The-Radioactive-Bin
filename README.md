@@ -106,8 +106,18 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 <img width="746" height="1102" alt="Screenshot 2026-12-31 163012" src="https://github.com/user-attachments/assets/82b0559d-6636-4c04-a2b5-9d535b827c31" />
 
 Stability recommendations, set virtual memory (pagefile size):
+
 Recommended for 32 GB RAM:
+
 Min: 20000 MB - 40000 MB  -- Bare minimum 20GB needs to be set.
+
+Press Windows + R → type sysdm.cpl,3 → Enter
+
+Performance → Settings → Advanced → Virtual memory → Change…
+
+Disable Automatically manage... → Custom size: Initial 20480 / Maximum 40960
+
+Set → Apply → OK → Restart
 
 [Follow instructions here if you don't know how to set it up yourself.](https://www.tomshardware.com/news/how-to-manage-virtual-memory-pagefile-windows-10,36929.html)
 
