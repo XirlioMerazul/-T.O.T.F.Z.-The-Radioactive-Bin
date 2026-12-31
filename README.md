@@ -136,9 +136,12 @@ Before installing **[T.O.T.F.Z.]**, ensure your PC has these prerequisites insta
 
   <img width="1455" height="1300" alt="Screenshot 2026-12-30 174524" src="https://github.com/user-attachments/assets/9bc5c06d-4b51-4a4d-a56f-68bbb68d1d8c" />
 
-10. `K` brings over the Skill Tree menu, this is where you'll do the build customization.
+10. `K` brings over the Skill Tree menu, this is where you'll do the build customization. I highly advise you rebind to another key like `0` that does not interfere with anything; `K` has a PDA tab and also Power System UI for Lootable Zone.
+    For Skill Tree you can rebind by clicking on the "Window Key" UI element, Lootable Zone's keybind can be changed in MCM.
 
   <img width="2554" height="1439" alt="Screenshot 2026-12-30 180923" src="https://github.com/user-attachments/assets/ae3555ab-71c0-4df2-90e0-a372c82263c3" />
+
+<img width="2554" height="1439" alt="Screenshot 2026-12-30 180923" src="https://github.com/user-attachments/assets/74f3b023-78e7-4518-b86c-d1b5b39f06b5" />
 
 
 11. It's imperative that you understand Lootable Zone and Craftable Zone ; or Lootable Zone at the bare minimum. I recommend reading [Lootable Zone Wiki](https://app.notion.com/p/Lootable-Zone-Wiki-3cd9b3bade3c8194af99df85e9e3c3d5) for Craftable Zone and Lootable Zone related information. You'll have to turn off the bolt system for some specific anomalies before you reach Zalissya and/or before you get some bolts; this is the nature of Lootable Zone.
