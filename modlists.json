@@ -21,22 +21,22 @@
     "links": {
       "image": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/blob/9c2a99862f98ea91d0130b8b33f737dcd6d34689/ToTFZ%20Image%20assets/TOTFZ_Splash1.jpg?raw=true",
       "readme": "hhttps://raw.githubusercontent.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/9c2a99862f98ea91d0130b8b33f737dcd6d34689/README.md",
-      "download": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/releases/download/v0.0.2/T.O.T.F.Z.-.The.Radioactive.Bin.v0.0.2.-WIP-.wabbajack",
+      "download": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin/releases/download/v0.0.3/T.O.T.F.Z.-.The.Radioactive.Bin.v0.0.3.-WIP-.wabbajack",
       "machineURL": "TOTFZTheRadioactiveBin",
       "websiteURL": "https://github.com/XirlioMerazul/-T.O.T.F.Z.-The-Radioactive-Bin"
     },
     "download_metadata": {
-      "Hash": "lNQHrRS7zDI=",
-      "Size": 134001277,
-      "NumberOfArchives": 167,
-      "SizeOfArchives": 12583571263,
-      "NumberOfInstalledFiles": 4096,
-      "SizeOfInstalledFiles": 15140481161,
-      "TotalSize": 27724052424
+      "Hash": "6xpwNZuv6To=",
+      "Size": 133990487,
+      "NumberOfArchives": 164,
+      "SizeOfArchives": 12473455719,
+      "NumberOfInstalledFiles": 4082,
+      "SizeOfInstalledFiles": 14980438279,
+      "TotalSize": 27453893998
     },
-    "version": "0.0.2",
-    "dateCreated": "2026-12-30T20:00:00Z",
-    "dateUpdated": "2026-12-30T20:00:00Z",
+    "version": "0.0.3",
+    "dateCreated": "2026-12-31T11:58:00Z",
+    "dateUpdated": "2026-12-31T11:58:00Z",
     "repositoryName": ""
   }
 ]
