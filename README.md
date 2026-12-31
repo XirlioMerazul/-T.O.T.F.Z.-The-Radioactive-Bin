@@ -17,7 +17,7 @@ It expands survival mechanics, A-Life encounters, anomalies, gear, and atmospher
 
 This collection is an absurdly massive WIP overhaul of S.T.A.L.K.E.R. 2 : Shadow of Chornobyl, using major overhaul mods such as OXA , Better Ballistics Redux - Hardcore Zone Overhaul , Project Itemization Reborn , Stalker Unlimited - Overhaul and Expansion , Redacted Zone and others, to provide a better and more interesting experience.
 
-> ⚠️ **Current Status:** `v0.0.2 -WIP-` (Early Work-in-Progress build — testing & feedback welcome and required).
+> ⚠️ **Current Status:** `v0.0.3 -WIP-` (Early Work-in-Progress build — testing & feedback welcome and required).
 
 ---
 
